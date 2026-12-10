@@ -1,1 +1,2 @@
 "Versi¢n 1.0 - Proyecto base" 
+"Funci¢n de notificaciones (a¤adida por A)" 
